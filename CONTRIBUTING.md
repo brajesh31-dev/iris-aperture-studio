@@ -1,0 +1,3 @@
+# Contributing
+
+Keep original artwork, fictional study names, mathematical scope and bounded state. Do not introduce real optical calibration, physical blade plans, photography exposure calculations, fabrication, client data, external runtime resources or protected artwork. Preserve the independent area oracle and all exact browser assertions; add meaningful tests for an actual change rather than suppressing a failed gate. Verify native keyboard and touch interaction, reduced motion and narrow viewport behavior. Document honest limitations and only claim hosted checks actually observed. Contribution does not confer a separate license grant.
